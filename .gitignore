@@ -1,0 +1,11 @@
+# Personal contact data - never upload this to GitHub
+contacts.json
+contacts_damaged_backup.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor folders
+.vscode/
+.idea/
